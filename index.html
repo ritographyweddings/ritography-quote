@@ -287,7 +287,10 @@ footer .logo{width:56px;height:56px;margin:0 auto 10px;background:var(--gold)}
 @media(min-width:760px){
  .masonry{columns:3 200px}
  .posters{grid-template-columns:1fr 1fr}
- .socials{grid-template-columns:repeat(3,1fr)}
+ .socials{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .soc{padding:12px 10px;gap:10px}
+ .soc .arr{display:none}
+ .soc small{font-size:.88rem;white-space:nowrap}
  .film{flex-basis:330px}
  .tariff-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
 }
