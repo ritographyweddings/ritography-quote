@@ -34,9 +34,9 @@ body{color:var(--paper);font:400 calc(4.6*var(--u))/1.35 var(--hand);-webkit-fon
 a{color:inherit}
 
 /* ---------- the frame ---------- */
-#card{position:fixed;inset:0;height:100vh;height:100svh;overflow:hidden;background:var(--red);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
-#rays{position:absolute;left:50%;top:46%;width:240vmax;height:240vmax;translate:-50% -50%;background:repeating-conic-gradient(#d8303a 0 9deg,var(--red) 9deg 18deg);animation:spin 90s linear infinite}
-#card::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(40,4,8,.55));pointer-events:none}
+#card{position:fixed;inset:0;height:100vh;height:100svh;overflow:hidden;background:var(--teal);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#rays{position:absolute;left:50%;top:46%;width:240vmax;height:240vmax;translate:-50% -50%;background:repeating-conic-gradient(#12695c 0 9deg,var(--teal) 9deg 18deg);animation:spin 90s linear infinite}
+#card::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(2,26,22,.6));pointer-events:none}
 #fx{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
 .perf{position:absolute;top:0;bottom:0;width:calc(4*var(--u));z-index:5;background:var(--ink) repeating-linear-gradient(180deg,transparent 0 calc(1.8*var(--u)),var(--paper) calc(1.8*var(--u)) calc(4.6*var(--u)),transparent calc(4.6*var(--u)) calc(6.4*var(--u))) center/calc(1.9*var(--u)) 100% no-repeat}
 .perf.l{left:0}.perf.r{right:0}
@@ -62,19 +62,18 @@ a{color:inherit}
 .party .wish{opacity:1;transform:none}
 
 /* ---------- scene ---------- */
-#scene{position:relative;z-index:4;min-height:0;padding:calc(13.5*var(--u)) calc(4*var(--u)) calc(8*var(--u))}
+#scene{position:relative;z-index:4;min-height:0;padding:calc(6*var(--u)) calc(4*var(--u)) calc(8*var(--u))}
 #scene svg{display:block;width:100%;height:100%;overflow:visible}
 .o{stroke:#14110d;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
 #scene svg [class*="a-"]{transform-box:fill-box}
 .a-pop{transform-origin:50% 100%;transform:translateY(130%);transition:transform .8s cubic-bezier(.2,1.4,.4,1)}
 .a-pop.two{transition-delay:.25s}.a-pop.three{transition-delay:.4s}
 .open .a-pop{transform:none}
+.a-sun{transform-origin:center;transform:scale(0);transition:transform .7s .1s cubic-bezier(.2,1.3,.4,1)}.open .a-sun{transform:none}
 .a-breathe{transform-origin:50% 100%;animation:breathe 2.6s ease-in-out infinite alternate}
 .party .a-breathe{animation:groove .87s ease-in-out infinite alternate}
 .a-lid{transform-origin:50% 0;transform:scaleY(0)}
 .party .a-lid{animation:wink 5s 1.2s infinite}
-.a-hat{opacity:0;transform-origin:50% 100%;transform:translateY(-420px) rotate(-60deg);transition:transform .8s .25s cubic-bezier(.3,1.35,.5,1)}
-.party .a-hat{transform:none;opacity:1}
 .a-bubble{transform-origin:0% 100%;transform:scale(0);transition:transform .35s cubic-bezier(.2,1.7,.4,1)}
 .say .a-bubble{transform:none}
 .a-spark{transform-origin:center;transform:scale(0)}
@@ -146,7 +145,7 @@ a{color:inherit}
 @media(min-aspect-ratio:4/5){
  :root{--u:.44vh}
  @supports(height:1svh){:root{--u:.44svh}}
- body{background:var(--wine)}
+ body{background:#06302a}
  #card{left:50%;right:auto;width:calc(124*var(--u));translate:-50% 0;box-shadow:0 0 0 calc(.8*var(--u)) var(--ink),0 0 calc(20*var(--u)) #000}
 }
 /* phone held sideways: too short for the tall card, so title left and Rito right */
@@ -155,7 +154,7 @@ a{color:inherit}
  @supports(height:1svh){:root{--u:min(.5vw,.78svh)}}
  #card{left:0;width:100%;translate:none;grid-template-columns:52% 48%;grid-template-rows:minmax(0,1fr) auto}
  #title{align-self:center;padding:0 0 0 calc(4*var(--u))}
- #scene{padding:calc(16*var(--u)) calc(4*var(--u)) calc(8*var(--u)) 0}
+ #scene{padding:calc(9*var(--u)) calc(4*var(--u)) calc(8*var(--u)) 0}
  #clap{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 calc(6*var(--u));padding:calc(5*var(--u)) calc(12*var(--u)) calc(2.5*var(--u))}
  .follow{margin:0}.credits{grid-column:1/-1;margin-top:calc(2.4*var(--u))}
  .stick.top{transform:rotate(-3deg)}
@@ -186,13 +185,12 @@ a{color:inherit}
     <svg viewBox="0 0 400 330" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Cartoon of Rito holding a camera, with a laptop and a lens on the desk">
       <defs>
         <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f4a2c"/><stop offset="1" stop-color="#c17648"/></linearGradient>
-        <clipPath id="hatc"><path d="M0 -88L34 0Q0 13 -34 0Z"/></clipPath>
         <clipPath id="scr"><rect x="10" y="238" width="112" height="70"/></clipPath>
       </defs>
+      <g class="a-sun"><circle cx="199" cy="172" r="160" fill="#14110d"/><circle cx="199" cy="172" r="156" fill="#ffd27a"/><circle cx="199" cy="172" r="147" fill="#c9202c" stroke="#14110d" stroke-width="3"/><g id="srays" transform="translate(199 172)"></g></g>
       <g id="me"><g class="a-pop"><g class="a-breathe">
         <image href="ny-avatar.webp" x="52" y="0" width="294" height="330"/>
         <g transform="translate(52 0) scale(.3774)"><g class="a-lid"><path d="M399 251Q404 226 431 225Q455 227 460 249Q452 260 431 261Q410 262 399 251Z" fill="url(#lid)"/><path d="M401 252Q412 261 431 260Q450 259 459 248" fill="none" stroke="#1d0d07" stroke-width="5" stroke-linecap="round"/></g></g>
-        <g class="a-hat"><g transform="translate(190 23) rotate(-9) scale(.74)"><path class="o" d="M0 -88L34 0Q0 13 -34 0Z" fill="#0e5a4f"/><g clip-path="url(#hatc)" stroke="#ffd27a" stroke-width="9"><path d="M-40 4L40 -28M-40 -24L40 -56M-40 -52L40 -84"/></g><path class="o" d="M0 -88L34 0Q0 13 -34 0Z" fill="none"/><circle class="o" cy="-90" r="10" fill="#fff3cf"/></g></g>
         <path class="a-spark" fill="#fff" stroke="#ffd27a" stroke-width="3" d="M194 135L204 180L250 160L216 196L262 212L212 216L226 262L194 226L162 262L176 216L126 212L172 196L138 160L184 180Z"/>
       </g></g></g>
 
@@ -267,17 +265,18 @@ function blades(r,turn,L,n=8){
 const shade=['#4a423b','#5b5149','#3f3832','#564c44','#4a423b','#5b5149','#3f3832','#564c44'];
 $('bl').innerHTML=shade.map(c=>`<polygon fill="${c}" stroke="#14110d" stroke-width="2.5" stroke-linejoin="round"/>`).join('');
 $('lrays').innerHTML='<rect x="-70" y="-70" width="140" height="140" fill="#c9202c"/>'+Array.from({length:20},(_,i)=>`<path transform="rotate(${i*18})" d="M0 0L90 0L85.6 27.8Z" fill="#d8303a"/>`).join('');
+$('srays').innerHTML=Array.from({length:20},(_,i)=>`<path transform="rotate(${i*18})" d="M0 0L145.5 0A145.5 145.5 0 0 1 143.7 22.8Z" fill="#d8303a"/>`).join('');
 let W,H,ox=0;
 function size(){const b=$('card').getBoundingClientRect(),c=$('fx'),d=Math.min(2,devicePixelRatio||1);W=b.width;H=b.height;ox=b.left;c.width=W*d;c.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
 /* k: 0 shutter closed, 1 fully open */
-function shutter(k){blades(k*76,k*1.3,220).forEach((p,i)=>$('bl').children[i].setAttribute('points',p));B.classList.toggle('shut',k<.06)}
+function shutter(k){if(!$('bl'))return;blades(k*76,k*1.3,220).forEach((p,i)=>$('bl').children[i].setAttribute('points',p));B.classList.toggle('shut',k<.06)}
 const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
 function slide(from,to,ms){return new Promise(done=>{const t0=performance.now();(function f(t){const k=Math.min(1,Math.max(0,(t-t0)/ms));shutter(from+(to-from)*ease(k));k<1?requestAnimationFrame(f):done()})(t0);setTimeout(done,ms+400)})}
 $('mini').innerHTML=blades(9,.3,20).map(p=>`<polygon points="${p}" fill="#3b2f6e" stroke="#14110d" stroke-width="1.4"/>`).join('');
 
 /* ---------- confetti and fireworks ---------- */
 const ctx=$('fx').getContext('2d'); let P=[],on=false;
-const COL=['#ffd27a','#fff3cf','#0ea08a','#3fa7c9','#e8557a','#ffb000'];
+const COL=['#ffd27a','#fff3cf','#ff5a5f','#3fa7c9','#e8557a','#ffb000'];
 const pick=a=>a[Math.random()*a.length|0];
 function burst(x,y,n,s,up=0){for(let i=0;i<n;i++){const a=Math.random()*6.283,v=s*(.35+Math.random()*.65);P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-up,c:pick(COL),w:4+Math.random()*7,r:Math.random()*6,q:Math.random()*.3-.15,t:0,l:120+Math.random()*80,k:0})}run()}
 function firework(){const x=W*(.1+Math.random()*.8),y=H*(.08+Math.random()*.4),c=pick(COL),n=16;for(let i=0;i<n;i++){const a=i/n*6.283;P.push({x,y,vx:Math.cos(a)*4.4,vy:Math.sin(a)*4.4,c,t:0,l:42,k:1})}run()}
