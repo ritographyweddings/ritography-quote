@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy New Year 2027 from Ritography</title>
+<meta name="description" content="A New Year wish from Ritography. Tap to open.">
+<meta name="theme-color" content="#0e5a4f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ritography">
+<meta property="og:title" content="Happy New Year 2027 from Ritography">
+<meta property="og:description" content="A New Year wish from Ritography. Tap to open.">
+<meta property="og:url" content="https://ritographyweddings.github.io/ritography-quote/2027">
+<meta property="og:image" content="https://ritographyweddings.github.io/ritography-quote/ny-preview.jpg">
+<meta property="og:image:secure_url" content="https://ritographyweddings.github.io/ritography-quote/ny-preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ritography logo with Happy New Year 2027">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ritographyweddings.github.io/ritography-quote/ny-preview.jpg">
+<link rel="icon" href="logo.png">
+<link rel="preload" as="image" href="ny-avatar.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Bangers&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c9202c;--gold:#ffd27a;--paper:#fff3cf;--ink:#14110d;--teal:#0e5a4f;--wine:#3a0d12;
+--boom:"Bangers",Impact,sans-serif;--num:"Baloo 2","Arial Black",sans-serif;--hand:"Kalam",cursive;
+--u:min(1vw,.44vh)}
+@supports(height:1svh){:root{--u:min(1vw,.44svh)}}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;background:var(--ink)}
+body{color:var(--paper);font:400 calc(4.6*var(--u))/1.35 var(--hand);-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none}
+a{color:inherit}
+
+/* ---------- the frame ---------- */
+#card{position:fixed;inset:0;height:100vh;height:100svh;overflow:hidden;background:var(--red);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+#rays{position:absolute;left:50%;top:46%;width:240vmax;height:240vmax;translate:-50% -50%;background:repeating-conic-gradient(#d8303a 0 9deg,var(--red) 9deg 18deg);animation:spin 90s linear infinite}
+#card::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(40,4,8,.55));pointer-events:none}
+#fx{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.perf{position:absolute;top:0;bottom:0;width:calc(4*var(--u));z-index:5;background:var(--ink) repeating-linear-gradient(180deg,transparent 0 calc(1.8*var(--u)),var(--paper) calc(1.8*var(--u)) calc(4.6*var(--u)),transparent calc(4.6*var(--u)) calc(6.4*var(--u))) center/calc(1.9*var(--u)) 100% no-repeat}
+.perf.l{left:0}.perf.r{right:0}
+.grain{position:fixed;inset:-50%;z-index:40;pointer-events:none;opacity:.1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:grain .8s steps(5) infinite}
+
+/* ---------- title ---------- */
+#title{position:relative;z-index:4;text-align:center;padding-top:calc(5*var(--u) + env(safe-area-inset-top))}
+.pres{display:inline-flex;align-items:center;gap:calc(2*var(--u));font:400 calc(4.3*var(--u))/1 var(--boom);letter-spacing:.2em;color:var(--gold)}
+.logo{display:inline-block;width:calc(11*var(--u));height:calc(11*var(--u));background:var(--paper);-webkit-mask:url(logo.png) center/contain no-repeat;mask:url(logo.png) center/contain no-repeat}
+.pres .logo{animation:wobble 4s ease-in-out infinite}
+.hny{display:block;font:400 calc(14.6*var(--u))/.95 var(--boom);letter-spacing:.03em;color:var(--gold);-webkit-text-stroke:calc(1.1*var(--u)) var(--ink);paint-order:stroke fill;margin-top:calc(2.5*var(--u));white-space:nowrap;
+ text-shadow:calc(.35*var(--u)) calc(.35*var(--u)) 0 var(--ink),calc(.7*var(--u)) calc(.7*var(--u)) 0 var(--ink),calc(1.05*var(--u)) calc(1.05*var(--u)) 0 var(--ink),calc(1.4*var(--u)) calc(1.4*var(--u)) 0 var(--ink)}
+.hny span{display:inline-block;transform:translateY(-60vh) rotate(-25deg);transition:transform .6s cubic-bezier(.2,1.5,.4,1)}
+.party .hny span{transform:rotate(var(--r))}
+.year{display:flex;justify-content:center;align-items:center;gap:calc(1*var(--u));font:800 calc(39*var(--u))/.78 var(--num);height:calc(31*var(--u));margin-top:calc(1.5*var(--u));perspective:calc(120*var(--u));rotate:-2deg}
+.d{color:var(--paper);-webkit-text-stroke:calc(1.6*var(--u)) var(--ink);paint-order:stroke fill;text-shadow:calc(.5*var(--u)) calc(.5*var(--u)) 0 var(--ink),calc(1*var(--u)) calc(1*var(--u)) 0 var(--ink),calc(1.5*var(--u)) calc(1.5*var(--u)) 0 var(--ink),calc(2*var(--u)) calc(2*var(--u)) 0 var(--ink)}
+.year svg{width:calc(27*var(--u));height:calc(27*var(--u));overflow:visible;filter:drop-shadow(calc(1.6*var(--u)) calc(1.6*var(--u)) 0 var(--ink))}
+.flip{position:relative;display:inline-block;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.6,.5,1)}
+.flip b{font-weight:800;display:block;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip b+b{position:absolute;inset:0;transform:rotateX(180deg);color:var(--gold)}
+.party .flip{transform:rotateX(180deg) scale(1.06)}
+.wish{font-weight:700;font-size:calc(5*var(--u));line-height:1.3;max-width:calc(84*var(--u));margin:calc(4*var(--u)) auto 0;opacity:0;transform:translateY(calc(4*var(--u)));transition:.6s .7s;text-shadow:0 1px 0 #0006}
+.party .wish{opacity:1;transform:none}
+
+/* ---------- scene ---------- */
+#scene{position:relative;z-index:4;min-height:0;padding:calc(13.5*var(--u)) calc(4*var(--u)) calc(8*var(--u))}
+#scene svg{display:block;width:100%;height:100%;overflow:visible}
+.o{stroke:#14110d;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+#scene svg [class*="a-"]{transform-box:fill-box}
+.a-pop{transform-origin:50% 100%;transform:translateY(130%);transition:transform .8s cubic-bezier(.2,1.4,.4,1)}
+.a-pop.two{transition-delay:.25s}.a-pop.three{transition-delay:.4s}
+.open .a-pop{transform:none}
+.a-breathe{transform-origin:50% 100%;animation:breathe 2.6s ease-in-out infinite alternate}
+.party .a-breathe{animation:groove .87s ease-in-out infinite alternate}
+.a-lid{transform-origin:50% 0;transform:scaleY(0)}
+.party .a-lid{animation:wink 5s 1.2s infinite}
+.a-hat{opacity:0;transform-origin:50% 100%;transform:translateY(-420px) rotate(-60deg);transition:transform .8s .25s cubic-bezier(.3,1.35,.5,1)}
+.party .a-hat{transform:none;opacity:1}
+.a-bubble{transform-origin:0% 100%;transform:scale(0);transition:transform .35s cubic-bezier(.2,1.7,.4,1)}
+.say .a-bubble{transform:none}
+.a-spark{transform-origin:center;transform:scale(0)}
+.flash .a-spark{animation:spark .5s}
+.a-hop{transform-origin:50% 100%}
+.party .a-hop{animation:hop .87s ease-in-out infinite}
+.a-bar{transform-origin:0 50%;transform:scaleX(.04)}
+.open .a-bar{transform:scaleX(1);transition:transform 1.7s .6s steps(9)}
+.a-play{animation:play 3.2s linear infinite}
+.a-done{opacity:0}.party .a-done{opacity:1}.party .a-load{opacity:0}
+.a-turn{transform-origin:center;animation:spin 14s linear infinite}
+#me{cursor:pointer}
+
+/* ---------- clapperboard ---------- */
+#clap{position:relative;z-index:6;background:var(--ink);padding:calc(5.5*var(--u)) calc(8*var(--u)) calc(3.5*var(--u) + env(safe-area-inset-bottom));text-align:center;transform:translateY(105%);transition:transform .6s cubic-bezier(.2,1.2,.4,1)}
+.open #clap{transform:none}
+.stick{position:absolute;left:0;right:0;top:calc(-3.2*var(--u));height:calc(6.4*var(--u));background:repeating-linear-gradient(115deg,var(--paper) 0 calc(6*var(--u)),var(--ink) calc(6*var(--u)) calc(12*var(--u)));border-block:calc(.8*var(--u)) solid var(--ink)}
+.stick.top{top:calc(-9*var(--u));transform-origin:0 100%;transform:rotate(-7deg);transition:transform .16s ease-in;background:repeating-linear-gradient(65deg,var(--paper) 0 calc(6*var(--u)),var(--ink) calc(6*var(--u)) calc(12*var(--u)))}
+.party .stick.top{transform:none}
+.follow{font:400 calc(7*var(--u))/1 var(--boom);letter-spacing:.05em;color:var(--gold);margin:calc(1.5*var(--u)) 0 calc(3*var(--u))}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:calc(3*var(--u))}
+.btn{display:block;text-decoration:none;background:var(--red);color:var(--paper);border:calc(.7*var(--u)) solid var(--paper);padding:calc(2.6*var(--u)) calc(1*var(--u)) calc(2.2*var(--u));box-shadow:calc(1*var(--u)) calc(1*var(--u)) 0 var(--gold);transform:scale(0);transition:transform .45s cubic-bezier(.2,1.6,.4,1)}
+.btn.f{background:var(--teal)}
+.party .btn{transform:none;transition-delay:.9s}.party .btn.f{transition-delay:1.05s}
+.btn:active{translate:2px 2px}
+.btn:focus-visible,#music:focus-visible,#tap:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn b{display:flex;align-items:center;justify-content:center;gap:.35em;font:400 calc(7*var(--u))/1 var(--boom);letter-spacing:.05em}
+.btn svg{width:.95em;height:.95em}
+.btn small{display:block;font-weight:700;font-size:calc(4.1*var(--u));line-height:1.2;margin-top:calc(1*var(--u))}
+.credits{font:400 calc(2.9*var(--u))/1.3 var(--boom);letter-spacing:.16em;color:#fff3cf99;margin-top:calc(3.6*var(--u))}
+
+/* ---------- camera opening ---------- */
+#cover{position:fixed;inset:0;z-index:20;overflow:hidden;cursor:pointer;background:var(--teal);transition:opacity .35s .75s}
+#cover::before{content:"";position:absolute;left:50%;top:46%;width:240vmax;height:240vmax;translate:-50% -50%;background:repeating-conic-gradient(#12695c 0 9deg,var(--teal) 9deg 18deg);animation:spin 90s linear infinite}
+#cam{position:absolute;left:50%;top:46%;width:calc(96*var(--u));height:calc(83.2*var(--u));translate:-50% -50%;overflow:visible;filter:drop-shadow(calc(1.6*var(--u)) calc(1.8*var(--u)) 0 #0006)}
+.c-body{animation:camrock 3s ease-in-out infinite alternate;transform-origin:0 0}
+.c-btn{transition:transform .1s}.shut .c-btn{transform:translateY(9px)}
+.c-fl{opacity:0}.shut .c-fl{opacity:1}
+.go #cam{transform:scale(13);transition:transform .95s cubic-bezier(.7,0,.9,.55);filter:none}
+.go #cover{opacity:0;pointer-events:none}
+.go .c-body{animation:none}
+.go #tap,.go .hud{opacity:0;transition:opacity .15s}
+#tap{position:absolute;left:50%;top:calc(46% + 50*var(--u));translate:-50% 0;cursor:pointer;white-space:nowrap;font:400 calc(8*var(--u))/1 var(--boom);letter-spacing:.06em;color:var(--paper);background:var(--red);border:calc(.8*var(--u)) solid var(--ink);padding:.6em 1em .5em;box-shadow:calc(1.4*var(--u)) calc(1.4*var(--u)) 0 var(--gold);animation:nudge 1.4s ease-in-out infinite}
+.hud{position:absolute;inset:calc(6*var(--u) + env(safe-area-inset-top)) calc(6*var(--u)) calc(6*var(--u) + env(safe-area-inset-bottom));font:800 calc(4*var(--u))/1 var(--num);color:var(--paper);text-align:left}
+.hud i{position:absolute;width:calc(9*var(--u));height:calc(9*var(--u));border:solid var(--paper);border-width:3px 0 0 3px}
+.hud i:nth-child(1){left:0;top:0}.hud i:nth-child(2){right:0;top:0;rotate:90deg}.hud i:nth-child(3){right:0;bottom:0;rotate:180deg}.hud i:nth-child(4){left:0;bottom:0;rotate:270deg}
+.hud span{position:absolute;display:flex;align-items:center;gap:.4em}
+.rec::before{content:"";width:.8em;height:.8em;border-radius:50%;background:#ff3b3b;animation:blink 1s steps(2) infinite}
+#white{position:fixed;inset:0;z-index:30;background:#fff;opacity:0;pointer-events:none}
+.flash #white{animation:white .6s ease-out}
+#music{position:absolute;z-index:8;right:calc(6*var(--u));top:calc(4.5*var(--u) + env(safe-area-inset-top));width:44px;height:44px;border-radius:50%;border:3px solid var(--ink);background:var(--gold);font-size:20px;line-height:1;color:var(--ink);cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
+#music.off::after{content:"";position:absolute;left:6px;right:6px;top:17px;height:3px;background:var(--red);rotate:-45deg}
+
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes grain{0%,100%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+@keyframes wobble{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes breathe{to{transform:scale(1.012,1.018)}}
+@keyframes groove{from{transform:rotate(-2deg)}to{transform:rotate(2deg) translateY(-4px)}}
+@keyframes wink{0%,4%{transform:scaleY(0)}7%,16%{transform:scaleY(1)}19%,100%{transform:scaleY(0)}}
+@keyframes spark{0%{transform:scale(0)}40%{transform:scale(1.3) rotate(20deg)}100%{transform:scale(0)}}
+@keyframes hop{0%,100%{transform:none}40%{transform:translateY(-12px) rotate(4deg)}70%{transform:translateY(0) scale(1.06,.94)}}
+@keyframes play{from{transform:translateX(0)}to{transform:translateX(92px)}}
+@keyframes camrock{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+@keyframes nudge{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg) scale(1.04)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes white{0%{opacity:1}100%{opacity:0}}
+
+/* ---------- wide screens: same phone card, centred ---------- */
+@media(min-aspect-ratio:4/5){
+ :root{--u:.44vh}
+ @supports(height:1svh){:root{--u:.44svh}}
+ body{background:var(--wine)}
+ #card{left:50%;right:auto;width:calc(124*var(--u));translate:-50% 0;box-shadow:0 0 0 calc(.8*var(--u)) var(--ink),0 0 calc(20*var(--u)) #000}
+}
+/* phone held sideways: too short for the tall card, so title left and Rito right */
+@media(orientation:landscape) and (max-height:500px){
+ :root{--u:min(.5vw,.78vh)}
+ @supports(height:1svh){:root{--u:min(.5vw,.78svh)}}
+ #card{left:0;width:100%;translate:none;grid-template-columns:52% 48%;grid-template-rows:minmax(0,1fr) auto}
+ #title{align-self:center;padding:0 0 0 calc(4*var(--u))}
+ #scene{padding:calc(16*var(--u)) calc(4*var(--u)) calc(8*var(--u)) 0}
+ #clap{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:0 calc(6*var(--u));padding:calc(5*var(--u)) calc(12*var(--u)) calc(2.5*var(--u))}
+ .follow{margin:0}.credits{grid-column:1/-1;margin-top:calc(2.4*var(--u))}
+ .stick.top{transform:rotate(-3deg)}
+ #cam{width:calc(76*var(--u));height:calc(66*var(--u));top:42%}#tap{top:calc(42% + 38*var(--u));font-size:calc(6.5*var(--u))}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.party .a-lid{transform:scaleY(0)}}
+</style>
+</head>
+<body>
+<div id="card">
+  <div id="rays"></div>
+  <canvas id="fx"></canvas>
+  <div class="perf l"></div><div class="perf r"></div>
+  <button id="music" aria-label="Music on or off">♪</button>
+
+  <header id="title">
+    <div class="pres"><span class="logo" role="img" aria-label="Ritography logo"></span>RITOGRAPHY PRESENTS</div>
+    <h1 aria-label="Happy New Year 2027">
+      <span class="hny" id="hny" aria-hidden="true"></span>
+      <span class="year" aria-hidden="true"><span class="d">2</span>
+        <svg viewBox="-50 -50 100 100"><clipPath id="mc"><circle r="30"/></clipPath><circle r="48" fill="#ffd27a" stroke="#14110d" stroke-width="4"/><g class="a-turn0"><circle r="40" fill="#14110d"/><circle r="40" fill="none" stroke="#fff3cf" stroke-width="3" stroke-dasharray="2 8.5"/></g><circle r="31" fill="#241c4a" stroke="#c9202c" stroke-width="3"/><g clip-path="url(#mc)"><g id="mini"></g></g><circle r="31" fill="none" stroke="#14110d" stroke-width="2"/><path d="M-20 -13Q-13 -23 -1 -24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><circle cx="14" cy="15" r="3.4" fill="#fff" opacity=".8"/></svg>
+        <span class="d">2</span><span class="d flip"><b>6</b><b>7</b></span></span>
+    </h1>
+    <p class="wish">May your year be well lit, full of laughter and never out of focus.</p>
+  </header>
+
+  <section id="scene">
+    <svg viewBox="0 0 400 330" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Cartoon of Rito holding a camera, with a laptop and a lens on the desk">
+      <defs>
+        <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8f4a2c"/><stop offset="1" stop-color="#c17648"/></linearGradient>
+        <clipPath id="hatc"><path d="M0 -88L34 0Q0 13 -34 0Z"/></clipPath>
+        <clipPath id="scr"><rect x="10" y="238" width="112" height="70"/></clipPath>
+      </defs>
+      <g id="me"><g class="a-pop"><g class="a-breathe">
+        <image href="ny-avatar.webp" x="52" y="0" width="294" height="330"/>
+        <g transform="translate(52 0) scale(.3774)"><g class="a-lid"><path d="M399 251Q404 226 431 225Q455 227 460 249Q452 260 431 261Q410 262 399 251Z" fill="url(#lid)"/><path d="M401 252Q412 261 431 260Q450 259 459 248" fill="none" stroke="#1d0d07" stroke-width="5" stroke-linecap="round"/></g></g>
+        <g class="a-hat"><g transform="translate(190 23) rotate(-9) scale(.74)"><path class="o" d="M0 -88L34 0Q0 13 -34 0Z" fill="#0e5a4f"/><g clip-path="url(#hatc)" stroke="#ffd27a" stroke-width="9"><path d="M-40 4L40 -28M-40 -24L40 -56M-40 -52L40 -84"/></g><path class="o" d="M0 -88L34 0Q0 13 -34 0Z" fill="none"/><circle class="o" cy="-90" r="10" fill="#fff3cf"/></g></g>
+        <path class="a-spark" fill="#fff" stroke="#ffd27a" stroke-width="3" d="M194 135L204 180L250 160L216 196L262 212L212 216L226 262L194 226L162 262L176 216L126 212L172 196L138 160L184 180Z"/>
+      </g></g></g>
+
+      <g class="a-pop two">
+        <rect class="o" x="2" y="230" width="128" height="86" rx="7" fill="#2b2622"/><rect x="10" y="238" width="112" height="70" fill="#0b0807"/>
+        <g clip-path="url(#scr)">
+          <g class="a-load"><text x="66" y="258" text-anchor="middle" font-family="'Baloo 2'" font-weight="800" font-size="13" fill="#fff3cf">EXPORTING 2027</text><rect x="20" y="264" width="92" height="9" fill="none" stroke="#fff3cf" stroke-width="2"/><g class="a-bar"><rect x="22" y="266" width="88" height="5" fill="#ffd27a"/></g></g>
+          <g class="a-done"><text x="66" y="269" text-anchor="middle" font-family="'Baloo 2'" font-weight="800" font-size="20" fill="#ffd27a">READY!</text></g>
+          <rect x="14" y="280" width="30" height="9" fill="#c9202c"/><rect x="46" y="280" width="44" height="9" fill="#0ea08a"/><rect x="92" y="280" width="26" height="9" fill="#ffb000"/><rect x="14" y="292" width="54" height="9" fill="#3fa7c9"/><rect x="70" y="292" width="48" height="9" fill="#e8557a"/>
+          <g class="a-play"><path d="M18 277V304" stroke="#fff" stroke-width="2.5"/><path d="M13 274h10l-5 7z" fill="#fff"/></g>
+        </g>
+        <path class="o" d="M-6 316H138L144 331H-12Z" fill="#fff3cf"/>
+      </g>
+
+      <g class="a-pop three"><g class="a-hop">
+        <rect class="o" x="331" y="304" width="58" height="26" rx="3" fill="#14110d"/><rect class="o" x="325" y="262" width="70" height="44" rx="5" fill="#2b2622"/><path d="M333 268V300M342 268V300M351 268V300M360 268V300M369 268V300M378 268V300M387 268V300" stroke="#14110d" stroke-width="4"/><path d="M325 304H395" stroke="#c9202c" stroke-width="5"/>
+        <rect class="o" x="320" y="240" width="80" height="24" rx="5" fill="#14110d"/><ellipse class="o" cx="360" cy="240" rx="40" ry="13" fill="#2b2622"/><ellipse cx="360" cy="240" rx="30" ry="8.5" fill="#241c4a" stroke="#ffd27a" stroke-width="2.5"/><path d="M340 238Q347 233 357 233" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle class="o" cx="348" cy="284" r="8" fill="#fff"/><circle class="o" cx="372" cy="284" r="8" fill="#fff"/><circle cx="350" cy="285" r="3.5" fill="#14110d"/><circle cx="370" cy="285" r="3.5" fill="#14110d"/><path d="M352 297q8 7 16 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </g></g>
+
+      <g class="a-bubble"><path class="o" fill="#fff" d="M274 44Q274 22 298 22H374Q396 22 396 44V56Q396 78 374 78H304L268 96L281 72Q274 66 274 56Z"/><text id="say" x="335" y="58" text-anchor="middle" font-family="'Kalam'" font-weight="700" font-size="21" fill="#14110d">Smile!</text></g>
+    </svg>
+  </section>
+
+  <footer id="clap">
+    <div class="stick top"></div><div class="stick"></div>
+    <div class="follow">FOLLOW FOR SURPRISES</div>
+    <div class="btns">
+      <a class="btn" href="https://www.instagram.com/ritographyweddings/" target="_blank" rel="noopener"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".8" fill="currentColor"/></svg>WEDDINGS</b><small>@ritographyweddings</small></a>
+      <a class="btn f" href="https://www.instagram.com/ritographyfashion/" target="_blank" rel="noopener"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r=".8" fill="currentColor"/></svg>FASHION</b><small>@ritographyfashion</small></a>
+    </div>
+    <div class="credits">STARRING YOU · DIRECTED BY RITO · RUNNING ALL YEAR</div>
+  </footer>
+</div>
+
+<div id="cover">
+  <div class="hud"><i></i><i></i><i></i><i></i><span class="rec" style="left:calc(4*var(--u));bottom:calc(4*var(--u))">REC</span><span style="right:calc(4*var(--u));bottom:calc(4*var(--u))">1 JAN · 00:00</span></div>
+  <svg id="cam" viewBox="-150 -130 300 260" role="img" aria-label="A camera with the Ritography logo inside its lens">
+    <defs><clipPath id="lc"><circle r="66"/></clipPath><mask id="lm"><image href="logo.png" x="-47" y="-47" width="94" height="94"/></mask><path id="ring" d="M0 -77A77 77 0 1 1 -.1 -77"/></defs>
+    <g class="c-body">
+      <path d="M-126 -84Q-168 -210 -96 -800M126 -84Q168 -210 96 -800" fill="none" stroke="#14110d" stroke-width="20"/><path d="M-126 -84Q-168 -210 -96 -800M126 -84Q168 -210 96 -800" fill="none" stroke="#c9202c" stroke-width="12"/>
+      <g class="c-btn"><rect class="o" x="-118" y="-104" width="38" height="26" rx="5" fill="#c9202c"/></g>
+      <rect class="o" x="74" y="-102" width="46" height="24" rx="4" fill="#ffd27a"/><path d="M83 -100V-82M92 -100V-82M101 -100V-82M110 -100V-82" stroke="#14110d" stroke-width="3"/>
+      <rect class="o" style="stroke-width:5" x="-142" y="-84" width="284" height="172" rx="24" fill="#2b2622"/>
+      <path class="o" style="stroke-width:5" fill="#fff3cf" d="M-142 -46V-60Q-142 -84 -118 -84H-66L-50 -126H50L66 -84H118Q142 -84 142 -60V-46Z"/>
+      <text y="-104" text-anchor="middle" style="font:400 17px var(--boom);letter-spacing:.08em" fill="#c9202c">RITOGRAPHY</text>
+      <rect class="o" x="94" y="-74" width="36" height="20" rx="4" fill="#9fe8ff"/><circle class="o" cx="-116" cy="-64" r="7" fill="#c9202c"/>
+      <path class="c-fl" fill="#fff" stroke="#ffd27a" stroke-width="3" d="M112 -112L119 -82L146 -92L128 -68L156 -62L128 -54L144 -30L118 -44L112 -14L105 -44L78 -30L96 -54L68 -62L96 -68L80 -92L105 -82Z"/>
+      <circle r="95" fill="#ffd27a" stroke="#14110d" stroke-width="5"/><circle r="87" fill="#14110d"/>
+      <text style="font:800 13px var(--num)" fill="#fff3cf" textLength="478" lengthAdjust="spacing"><textPath href="#ring">HAPPY NEW YEAR 2027 · RITOGRAPHY LENS · SMILE PLEASE ·</textPath></text>
+      <circle r="69" fill="#c9202c"/>
+    </g>
+    <g clip-path="url(#lc)"><g id="lrays"></g><rect id="llogo" x="-50" y="-50" width="100" height="100" fill="#ffd27a" mask="url(#lm)"/><g id="bl"></g></g>
+    <circle r="66" fill="none" stroke="#14110d" stroke-width="4"/><path d="M-50 -26Q-40 -46 -20 -54" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><circle cx="36" cy="40" r="5" fill="#fff" opacity=".7"/>
+  </svg>
+  <button id="tap">TAP TO OPEN</button>
+</div>
+<div id="white"></div>
+<div class="grain"></div>
+<audio id="audio" src="ny-tune.mp3" loop preload="auto"></audio>
+
+<script>
+const $=id=>document.getElementById(id), B=document.body, calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+$('hny').innerHTML=[...'HAPPY NEW YEAR'].map((c,i)=>c===' '?'&nbsp;':`<span style="--r:${[-5,4,-3,5,-4,0,4,-5,3,0,-4,5,-3,4][i]}deg;transition-delay:${i*.035}s">${c}</span>`).join('');
+
+/* ---------- aperture blades (pinwheel of 8 triangles round an octagon hole) ---------- */
+function blades(r,turn,L,n=8){
+  const V=i=>{const a=turn+i*2*Math.PI/n;return[r*Math.cos(a),r*Math.sin(a)]}, D=i=>{const a=turn+(i+.5)*2*Math.PI/n+Math.PI/2;return[Math.cos(a),Math.sin(a)]};
+  return Array.from({length:n},(_,i)=>{const v=V(i),a=D(i),b=D(i-1);return [v,[v[0]+a[0]*L,v[1]+a[1]*L],[v[0]+b[0]*L,v[1]+b[1]*L]].map(p=>p.map(x=>x.toFixed(1)).join()).join(' ')});
+}
+const shade=['#4a423b','#5b5149','#3f3832','#564c44','#4a423b','#5b5149','#3f3832','#564c44'];
+$('bl').innerHTML=shade.map(c=>`<polygon fill="${c}" stroke="#14110d" stroke-width="2.5" stroke-linejoin="round"/>`).join('');
+$('lrays').innerHTML='<rect x="-70" y="-70" width="140" height="140" fill="#c9202c"/>'+Array.from({length:20},(_,i)=>`<path transform="rotate(${i*18})" d="M0 0L90 0L85.6 27.8Z" fill="#d8303a"/>`).join('');
+let W,H,ox=0;
+function size(){const b=$('card').getBoundingClientRect(),c=$('fx'),d=Math.min(2,devicePixelRatio||1);W=b.width;H=b.height;ox=b.left;c.width=W*d;c.height=H*d;ctx.setTransform(d,0,0,d,0,0)}
+/* k: 0 shutter closed, 1 fully open */
+function shutter(k){blades(k*76,k*1.3,220).forEach((p,i)=>$('bl').children[i].setAttribute('points',p));B.classList.toggle('shut',k<.06)}
+const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+function slide(from,to,ms){return new Promise(done=>{const t0=performance.now();(function f(t){const k=Math.min(1,Math.max(0,(t-t0)/ms));shutter(from+(to-from)*ease(k));k<1?requestAnimationFrame(f):done()})(t0);setTimeout(done,ms+400)})}
+$('mini').innerHTML=blades(9,.3,20).map(p=>`<polygon points="${p}" fill="#3b2f6e" stroke="#14110d" stroke-width="1.4"/>`).join('');
+
+/* ---------- confetti and fireworks ---------- */
+const ctx=$('fx').getContext('2d'); let P=[],on=false;
+const COL=['#ffd27a','#fff3cf','#0ea08a','#3fa7c9','#e8557a','#ffb000'];
+const pick=a=>a[Math.random()*a.length|0];
+function burst(x,y,n,s,up=0){for(let i=0;i<n;i++){const a=Math.random()*6.283,v=s*(.35+Math.random()*.65);P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-up,c:pick(COL),w:4+Math.random()*7,r:Math.random()*6,q:Math.random()*.3-.15,t:0,l:120+Math.random()*80,k:0})}run()}
+function firework(){const x=W*(.1+Math.random()*.8),y=H*(.08+Math.random()*.4),c=pick(COL),n=16;for(let i=0;i<n;i++){const a=i/n*6.283;P.push({x,y,vx:Math.cos(a)*4.4,vy:Math.sin(a)*4.4,c,t:0,l:42,k:1})}run()}
+function run(){if(on||calm)return;on=true;let last=performance.now();(function f(t){const dt=Math.min(3,(t-last)/16.7);last=t;ctx.clearRect(0,0,W,H);
+  P=P.filter(p=>(p.t+=dt)<p.l&&p.y<H+20);
+  for(const p of P){if(p.k){p.vx*=.955**dt;p.vy*=.955**dt;p.x+=p.vx*dt;p.y+=p.vy*dt;ctx.globalAlpha=1-p.t/p.l;ctx.strokeStyle=p.c;ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(p.x-p.vx*4,p.y-p.vy*4);ctx.stroke()}
+   else{p.vx*=.98**dt;p.vy=p.vy*.98**dt+.16*dt;p.x+=(p.vx+Math.sin(p.t*.08+p.r)*.6)*dt;p.y+=p.vy*dt;p.r+=p.q*dt;ctx.globalAlpha=Math.min(1,(p.l-p.t)/30);ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.r);ctx.fillStyle=p.c;ctx.fillRect(-p.w/2,-p.w/3*Math.abs(Math.cos(p.t*.12)),p.w,p.w*.66*Math.abs(Math.cos(p.t*.12))+1);ctx.restore()}}
+  ctx.globalAlpha=1;if(P.length)requestAnimationFrame(f);else on=false})(last)}
+
+/* ---------- sound ---------- */
+let ac,music=true;
+function click(){if(!ac||!music)return;[0,.09].forEach((d,k)=>{const n=ac.sampleRate*.05|0,b=ac.createBuffer(1,n,ac.sampleRate),x=b.getChannelData(0);for(let i=0;i<n;i++)x[i]=(Math.random()*2-1)*Math.exp(-i/n*9);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=k?1700:2900;g.gain.value=.9;s.connect(f).connect(g).connect(ac.destination);s.start(ac.currentTime+d)})}
+$('music').onclick=()=>{music=!music;$('music').classList.toggle('off',!music);music?$('audio').play().catch(()=>{}):$('audio').pause()};
+document.addEventListener('visibilitychange',()=>{const a=$('audio');if(document.hidden)a.pause();else if(music&&B.classList.contains('party'))a.play().catch(()=>{})});
+
+/* ---------- the show ---------- */
+function snap(){click();B.classList.remove('flash');void B.offsetWidth;B.classList.add('flash');const m=$('me').getBoundingClientRect(),x=m.left-ox+m.width*.48,y=m.top+m.height*.5;burst(x,y,calm?0:90,13,5)}
+function say(t){B.classList.remove('say');setTimeout(()=>{const L=t.split('|');$('say').innerHTML=L.map((x,i)=>`<tspan x="335" y="${L.length>1?46+i*21:58}">${x}</tspan>`).join('');$('say').style.fontSize=(L.length>1?19:21)+'px';B.classList.add('say')},180)}
+let started=false;
+async function start(){
+  if(started)return;started=true;
+  try{ac=new(window.AudioContext||webkitAudioContext)();ac.resume()}catch(e){}
+  const a=$('audio');a.muted=true;a.play().then(()=>{if(!B.classList.contains('party')){a.pause();a.currentTime=0}a.muted=false}).catch(()=>{a.muted=false});
+  if(!calm){await slide(now,0,110);click();await wait(130);await slide(0,1,300);B.classList.add('go');await wait(620);B.classList.add('open');await wait(520)}
+  B.classList.add('open');$('cover').remove();
+  await wait(calm?100:500);say('Smile!');await wait(calm?300:1300);
+  snap();B.classList.add('party');a.muted=false;if(music)a.play().catch(()=>{});
+  say('Happy New|Year 2027!');
+  if(!calm){for(let i=0;i<5;i++)setTimeout(firework,300+i*380);setInterval(()=>{if(!document.hidden)firework()},2600)}
+}
+$('cover').onclick=start;
+const quips=['One more!','Chin up!','So good!','Too cute!','Got it!','Say cheese!'];let q=0;
+$('me').onclick=()=>{if(B.classList.contains('party')){snap();say(quips[q++%quips.length])}};
+
+addEventListener('resize',size);size();
+let now=1;
+if(calm)shutter(1);else{const t0=performance.now();(function idle(t){if(started)return;const p=((t-t0)+1500)%2700; // closed at first, opens on the logo, holds, snaps shut
+  now=p<1350?1:p<1470?1-(p-1350)/120:p<1650?0:p<2150?ease((p-1650)/500):1;shutter(now);requestAnimationFrame(idle)})(t0)}
+</script>
+</body>
+</html>
